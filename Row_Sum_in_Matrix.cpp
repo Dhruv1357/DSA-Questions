@@ -6,6 +6,7 @@ class Solution
   public:
     vector<int> rowSum(vector<vector<int>>& mat) 
     {
+        
         int sum;
         vector<int>ans;
         
@@ -20,6 +21,6 @@ class Solution
         }
 
         return ans;
-        
+
     }
 };
