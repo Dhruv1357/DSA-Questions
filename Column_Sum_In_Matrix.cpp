@@ -6,7 +6,6 @@ class Solution {
     {
         int sum;
         vector<int>ans;
-    
         for(int j=0;j<mat[0].size();j++)
         {
             sum = 0;
