@@ -1,12 +1,13 @@
 #include <iostream>
 using namespace std;
-class Solution {
+class Solution 
+{
   public:
     vector<int> colSum(vector<vector<int>>& mat) 
     {
         int sum;
         vector<int>ans;
-        
+
         for(int j=0;j<mat[0].size();j++)
         {
             sum = 0;
