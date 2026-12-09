@@ -15,9 +15,10 @@ class Solution
             {
                 sum+=mat[i][j];
             }
+            
             ans.push_back(sum);
         }
-        
+
         return ans;
     }
 };
