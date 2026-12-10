@@ -3,7 +3,7 @@ using namespace std;
 class Solution 
 {
   public:
-    vector<int> colSum(vector<vector<int>>& mat) 
+    vector<int> colSum(vector<vector<int>>& mat)
     {
         int sum;
         vector<int>ans;
@@ -15,7 +15,7 @@ class Solution
             {
                 sum+=mat[i][j];
             }
-            
+
             ans.push_back(sum);
         }
 
