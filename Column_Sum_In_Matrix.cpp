@@ -4,6 +4,7 @@ class Solution
 {
   public:
     vector<int> colSum(vector<vector<int>>& mat)
+    
     {
         int sum;
         vector<int>ans;
