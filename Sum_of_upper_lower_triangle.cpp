@@ -2,7 +2,7 @@ class Solution {
   public:
     vector<int> sumTriangles(vector<vector<int>>& mat) 
     {
-        // code here
+
         int sumUp = 0,sumDown = 0;
         vector<int>ans;
         
