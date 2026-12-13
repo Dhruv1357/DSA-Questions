@@ -19,10 +19,10 @@ class Solution {
                 sumDown+=mat[i][j];
             }
         }
-        
+
         ans.push_back(sumUp);
         ans.push_back(sumDown);
-        
+    
         return ans;
     }
 };
