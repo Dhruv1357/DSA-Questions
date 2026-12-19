@@ -55,7 +55,7 @@ class Solution {
             v[i] = v[v.size()-i-1];
             v[v.size()-i-1] = temp;
         }
-        
+    
         return v;
     }
 };
