@@ -24,7 +24,7 @@ class Solution {
                 v.push_back(a[i][j]);
                 i++;
             }
-            
+        
             if(R>1)
             {
                 i=br1,j=br2-1;
