@@ -34,7 +34,7 @@ class Solution {
                     j--;
                 }
             }
-        
+    
             if(C>1)
             {
                 i=bl1-1,j=bl2;
