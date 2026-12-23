@@ -48,7 +48,7 @@ class Solution {
             R-=2,C-=2;
             tl1++,tl2++,tr1++,tr2--,br1--,br2--,bl1--,bl2++;
         }
-        
+    
         int temp;
         for(int i=0;i<v.size()/2;i++)
         {
