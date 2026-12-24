@@ -2,7 +2,6 @@ class Solution {
   public:
     bool identicalMat(vector<vector<int>> mat1, vector<vector<int>> mat2) 
     {
-        // code here
         
         for(int i=0;i<mat1.size();i++)
         {
