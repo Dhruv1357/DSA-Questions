@@ -1,3 +1,5 @@
+#include <iostream>
+using namespace std;
 class Solution {
   public:
     bool identicalMat(vector<vector<int>> mat1, vector<vector<int>> mat2) 
