@@ -4,7 +4,7 @@ class Solution {
   public:
     bool identicalMat(vector<vector<int>> mat1, vector<vector<int>> mat2) 
     {
-        
+    
         for(int i=0;i<mat1.size();i++)
         {
             for(int j=0;j<mat1.size();j++)
@@ -13,7 +13,7 @@ class Solution {
                     return false;
             }
         }
-        
+
         return true;
     }
 };
