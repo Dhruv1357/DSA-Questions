@@ -26,3 +26,4 @@
 | 24 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | LeetCode | Medium | 25 Oct 2026 | 01:57 pm |
 | 25 | [Check Inorder of BST](https://www.geeksforgeeks.org/problems/inorder-traversal-and-bst5855/1) | GeeksForGeeks | Easy | 28 Dec 2026 | 08:39 pm |
 | 26 | [Root Equals Sum of Children](https://leetcode.com/problems/root-equals-sum-of-children/) | LeetCode | Easy | 28 Dec 2026 | 08:47 pm |
+| 27 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | LeetCode | Easy | 28 Dec 2026 | 08:55 pm |
