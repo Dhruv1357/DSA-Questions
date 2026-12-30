@@ -1,11 +1,11 @@
 {
-  "totalSolved": 27,
+  "totalSolved": 28,
   "currentStreak": 1,
   "maxStreak": 3,
-  "lastSyncDate": "2026-12-28",
-  "todayCount": 3,
+  "lastSyncDate": "2026-12-31",
+  "todayCount": 1,
   "difficultyCounts": {
-    "easy": 21,
+    "easy": 22,
     "medium": 4,
     "hard": 0,
     "basic": 2
@@ -37,7 +37,8 @@
     "LeetCode_Insert_into_a_Binary_Search_Tree": true,
     "GeeksForGeeks_Check_Inorder_of_BST": true,
     "LeetCode_Root_Equals_Sum_of_Children": true,
-    "LeetCode_Sum_of_Left_Leaves": true
+    "LeetCode_Sum_of_Left_Leaves": true,
+    "GeeksForGeeks_Binary_Tree_K_Level_Sum": true
   },
   "activityHistory": {
     "2026-09-08": 2,
@@ -49,7 +50,8 @@
     "2026-10-23": 1,
     "2026-10-24": 1,
     "2026-10-25": 1,
-    "2026-12-28": 3
+    "2026-12-28": 3,
+    "2026-12-31": 1
   },
   "todayProblems": [
     "Remove Outermost Parentheses",
@@ -78,6 +80,7 @@
     "Insert into a Binary Search Tree",
     "Check Inorder of BST",
     "Root Equals Sum of Children",
-    "Sum of Left Leaves"
+    "Sum of Left Leaves",
+    "Binary Tree K Level Sum"
   ]
 }

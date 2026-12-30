@@ -27,3 +27,4 @@
 | 25 | [Check Inorder of BST](https://www.geeksforgeeks.org/problems/inorder-traversal-and-bst5855/1) | GeeksForGeeks | Easy | 28 Dec 2026 | 08:39 pm |
 | 26 | [Root Equals Sum of Children](https://leetcode.com/problems/root-equals-sum-of-children/) | LeetCode | Easy | 28 Dec 2026 | 08:47 pm |
 | 27 | [Sum of Left Leaves](https://leetcode.com/problems/sum-of-left-leaves/) | LeetCode | Easy | 28 Dec 2026 | 08:55 pm |
+| 28 | [Binary Tree K Level Sum](https://www.geeksforgeeks.org/problems/binary-tree-k-level-sum3857/1?page=3&category=Tree&sortBy=difficulty) | GeeksForGeeks | Easy | 31 Dec 2026 | 12:06 am |
